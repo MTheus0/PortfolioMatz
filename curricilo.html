@@ -1,168 +1,66 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./bootstrap.css">
-    <script src="./js/script.js"></script>
-    <link rel="stylesheet" href="./estilo.css">
-    <title>Portifolio</title>
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="estilo.css">
+    <title>Document</title>
 </head>
-
 <body>
-
-
     <header>
-        <h1>Portifolio - Teste</h1>
-        <nav class="navbar navbar-expand-lg">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="#">Navegação</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav">
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#sobre">Sobre</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#formacao">Formação</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#projetos">Projetos</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link disabled" aria-disabled="true">Hobbies</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#contato">Contato</a>
-                        </li>
-                    </ul>
+        <div>
+            <h1>Portifolio - Testes</h1>
+            <section>
+                <h3>Quem sou eu</h3>
+                <p>
+                    Meu nome é Matheus Verissimo, gosto de tecnologia, musica, filmes e livros.
+                    Minha curiosidade sobre tecnologia me levou até a programação,<br> me identifico muito com
+                    a area de Full-stack e tenho curiosidade sobre desenvolvimento de IAs.
+                </p>
+            </section>
+            <section>
+                <h3>Sobre mim</h3>
+                <p>
+                    Sempre me interessei por tecnologia, dês de mais novo sempre gostei de acompanhar videos e reviews sobre computadores,<br>
+                     processadores e principalmente de robôs e softwares.
+                    <br>
+                    <br>
+                    Esse interesse me fez chegar na programação, que é onde busco sempre melhorar e me desenvolver. <br>
+                    Atualmente estou cursando Tecnico em informatica no Senac São Paulo, tenho conhecimentos de manutenção de computadores,<br>
+                    basico de redes com foco em Windows Server, alem de programação com Html, css, C# e SQLserver.
+                </p>
+            </section>
+            <section>
+                <h3>Habilidades</h3>
+
+                <div class="card" style="width: 18rem;">
+                    <div class="card-body">
+                        <h4 class="card-title">
+                            Hard Skills
+                        </h4>
+
+                        <p class="card-text">
+                            C#, CSS, Html, bootstrap, SQLserver, Windows Server, Linux, pacote office
+                        </p>
+                        
+                    </div>
                 </div>
-            </div>
-        </nav>
+
+                <div class="card" style="width: 18rem;">
+                    <div class="card-body">
+                        <h4 class="card-title">
+                            Soft Skills
+                        </h4>
+
+                        <p class="card-text">
+                            Organização, coolaboração, boa comunicação, trabalho em equipe
+                        </p>
+                        
+                    </div>
+                </div>
+            </section>
+        </div>
     </header>
-    <main>
-        <section class="text-center p-5">
-            <h1>Matheus Verissimo</h1>
-            <p>| Estudante de TI |</p>
-        </section>
-
-        <div class="accordion mt-4" id="sobre">
-            <div class="accordion-item">
-                <h2 class="accordion-header">
-                    <button id="accordionUm" class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
-                        Sobre mim
-                    </button>
-                </h2>
-                <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-                    <div class="accordion-body">
-                        <article>
-                            <p>Olá, Meu nome é Matheus Verissimo de Almeida, tenho 18 anos de idade, moro em Ferraz
-                                de
-                                Vasconcelos - SP, esse é meu Portifolio - Teste, gosto de tecnologia, series e
-                                cinema,
-                                ouvir
-                                musica e ler um bom livro.</p>
-                        </article>
-                    </div>
-                </div>
-            </div>
-            <div class="accordion-item" id="formacao">
-                <h2 class="accordion-header">
-                    <button id="accordionDois" class="accordion-button collapsed" type="button"
-                        data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false"
-                        aria-controls="flush-collapseTwo">
-                        <h2>Formação</h2>
-                    </button>
-                </h2>
-                <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-                    <div class="accordion-body">
-                        <article>
-                            <h3>Ensino medio Completo</h3>
-                            <h4>Escola Araci Zebral Teixeira</h4>
-                            <br>
-                            <h3>Curso Tecnico em Informatica</h3>
-                            <h4>Senac Sp - Unidade São Miguel Paulista</h4>
-                            <p>Cursando - Data de conclusão estimada: 09/26</p>
-                            <br>
-                            <h3>Curso de Gestão Empresarial</h3>
-                        </article>
-                    </div>
-                </div>
-            </div>
-            <div class="accordion-item" id="projetos">
-                <h2 class="accordion-header">
-                    <button id="accordionTres" class="accordion-button collapsed" type="button"
-                        data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false"
-                        aria-controls="flush-collapseThree">
-                        <h2>Projetos</h2>
-                    </button>
-                </h2>
-                <div id="flush-collapseThree" class="accordion-collapse collapse"
-                    data-bs-parent="#accordionFlushExample">
-                    <div class="accordion-body">
-                        <section>
-                            <p>Aqui estão alguns dos projetos que eu fiz durante o tempo de curso:
-                            </p>
-                            <div class="card-projeto">
-                                <h3>Projeto de Hardware</h3>
-                                <a href="#">Projeto Hardware</a>
-                                <p>Sobre o projeto: O primeiro projeto de Hardware que eu fiz. O obejtivo foi: Em
-                                    grupo,
-                                    criar
-                                    uma empresa para atender um cliente(Real ou ficticio) e montar uma configuração
-                                    de
-                                    Hardware,
-                                    Software e perifericos.</p>
-                                <p><strong>Tecnologias:</strong> VirtualBox</p>
-                                <a class="btn" href="">Ver projeto</a>
-                            </div>
-                            <div class="card-projeto">
-                                <h3>Projeto de Redes</h3>
-                                <a href="#">Projeto de Redes</a>
-                                <p>Sobre o projeto: O Projeto final de Redes e Infraestrutura, novamente realizamos
-                                    em
-                                    grupo. O
-                                    obejtivo foi: Realizar um diagnostico de redes, criar um orçamento e escolher
-                                    peças
-                                    como:
-                                    Rack de servidor, switches, cabos, roteadores e o Hardwaredo servidor.</p>
-                                <p><strong>Tecnologias:</strong> VirtualBox, Cisco Packet Tracer, Draw.Io</p>
-                                <a class="btn" href="#">Ver projeto</a>
-                            </div>
-                        </section>
-                    </div>
-                </div>
-            </div>
-
-            <div class="accordion-item" id="contato">
-                <h2 class="accordion-header">
-                    <button id="accordionQuatro" class="accordion-button collapsed" type="button"
-                        data-bs-toggle="collapse" data-bs-target="#flush-collapseFive" aria-expanded="false"
-                        aria-controls="flush-collapseFive">
-                        <h3>Contato</h3>
-                    </button>
-                </h2>
-                <div id="flush-collapseFive" class="accordion-collapse collapse"
-                    data-bs-parent="#accordionFlushExample">
-                    <div class="accordion-body">
-                        <footer>
-
-                            <p>E-mail: Matverialmeida2@gmail.com</p>
-                            <p>Whatsapp: (55) 11 98567-0986</p>
-                        </footer>
-
-                    </div>
-                </div>
-            </div>
-
-            <br><br><br><br><br><br>
-    </main>
-
 </body>
-
 </html>
